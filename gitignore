@@ -1,0 +1,18 @@
+# Secrets / account details – never commit
+.env
+*.pem
+*.ppk
+credentials*
+config_local.py
+
+# Raw dataset and generated data (download from UCI instead)
+ai4i2020.csv
+data/*.csv
+prepared/
+*.zip
+batch_predictions.out
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
