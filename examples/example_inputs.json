@@ -1,0 +1,125 @@
+{
+  "valid": [
+    {
+      "record_id": 35,
+      "true_class": 1,
+      "reading": {
+        "type": "L",
+        "air_temperature_k": 298.9,
+        "process_temperature_k": 310.2,
+        "rotational_speed_rpm": 2737.0,
+        "torque_nm": 8.8,
+        "tool_wear_min": 142.0
+      }
+    },
+    {
+      "record_id": 49,
+      "true_class": 1,
+      "reading": {
+        "type": "H",
+        "air_temperature_k": 302.3,
+        "process_temperature_k": 310.9,
+        "rotational_speed_rpm": 1366.0,
+        "torque_nm": 48.4,
+        "tool_wear_min": 130.0
+      }
+    },
+    {
+      "record_id": 104,
+      "true_class": 1,
+      "reading": {
+        "type": "L",
+        "air_temperature_k": 295.6,
+        "process_temperature_k": 306.1,
+        "rotational_speed_rpm": 1372.0,
+        "torque_nm": 55.6,
+        "tool_wear_min": 215.0
+      }
+    },
+    {
+      "record_id": 0,
+      "true_class": 0,
+      "reading": {
+        "type": "L",
+        "air_temperature_k": 298.1,
+        "process_temperature_k": 309.0,
+        "rotational_speed_rpm": 1557.0,
+        "torque_nm": 36.0,
+        "tool_wear_min": 56.0
+      }
+    },
+    {
+      "record_id": 1,
+      "true_class": 0,
+      "reading": {
+        "type": "M",
+        "air_temperature_k": 297.7,
+        "process_temperature_k": 308.5,
+        "rotational_speed_rpm": 1559.0,
+        "torque_nm": 35.2,
+        "tool_wear_min": 127.0
+      }
+    },
+    {
+      "record_id": 2,
+      "true_class": 0,
+      "reading": {
+        "type": "L",
+        "air_temperature_k": 301.5,
+        "process_temperature_k": 309.8,
+        "rotational_speed_rpm": 1549.0,
+        "torque_nm": 38.5,
+        "tool_wear_min": 81.0
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "case": "missing field",
+      "reading": {
+        "type": "L",
+        "air_temperature_k": 298.9,
+        "process_temperature_k": 310.2,
+        "rotational_speed_rpm": 2737.0,
+        "tool_wear_min": 142.0
+      },
+      "expected": "rejected: Missing field: torque_nm"
+    },
+    {
+      "case": "unsupported Type",
+      "reading": {
+        "type": "X",
+        "air_temperature_k": 298.9,
+        "process_temperature_k": 310.2,
+        "rotational_speed_rpm": 2737.0,
+        "torque_nm": 8.8,
+        "tool_wear_min": 142.0
+      },
+      "expected": "rejected: Unsupported Type 'X'"
+    },
+    {
+      "case": "non-numeric value",
+      "reading": {
+        "type": "L",
+        "air_temperature_k": 298.9,
+        "process_temperature_k": 310.2,
+        "rotational_speed_rpm": 2737.0,
+        "torque_nm": 8.8,
+        "tool_wear_min": "abc"
+      },
+      "expected": "rejected: tool_wear_min must be a number"
+    },
+    {
+      "case": "non-finite value",
+      "reading": {
+        "type": "L",
+        "air_temperature_k": 298.9,
+        "process_temperature_k": 310.2,
+        "rotational_speed_rpm": "inf",
+        "torque_nm": 8.8,
+        "tool_wear_min": 142.0
+      },
+      "expected": "rejected: rotational_speed_rpm must be a finite number"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "training_runtime_seconds": {
+    "it7207-a-20261222-130808": 130,
+    "it7207-b-20261222-130808": 129
+  },
+  "training_instance": "ml.m5.large",
+  "saved_model_size_kb": 58.5,
+  "batch_transform": {
+    "instance": "ml.m5.large",
+    "records": 1500,
+    "job_run_seconds": 109.681,
+    "total_seconds_incl_startup": 263.008
+  },
+  "endpoint": {
+    "instance": "ml.m5.large",
+    "creation_seconds": 242,
+    "latency": {
+      "requests": 10,
+      "mean_ms": 17.2,
+      "median_ms": 13.9,
+      "max_ms": 39.6
+    }
+  }
+}

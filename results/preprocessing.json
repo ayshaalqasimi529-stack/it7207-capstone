@@ -1,0 +1,67 @@
+{
+  "dataset": "UCI AI4I 2020 Predictive Maintenance (ai4i2020.csv)",
+  "doi": "10.24432/C5HS5C",
+  "sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "seed": 42,
+  "feature_order": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "units": {
+    "Type": "L/M/H",
+    "Air temperature [K]": "Kelvin",
+    "Process temperature [K]": "Kelvin",
+    "Rotational speed [rpm]": "rpm",
+    "Torque [Nm]": "Nm",
+    "Tool wear [min]": "minutes"
+  },
+  "dropped_columns": [
+    "UDI",
+    "Product ID",
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ],
+  "type_map": {
+    "L": 0,
+    "M": 1,
+    "H": 2
+  },
+  "target": "Machine failure",
+  "split": {
+    "train": {
+      "rows": 7000,
+      "class_0": 6763,
+      "class_1": 237
+    },
+    "validation": {
+      "rows": 1500,
+      "class_0": 1449,
+      "class_1": 51
+    },
+    "test": {
+      "rows": 1500,
+      "class_0": 1449,
+      "class_1": 51
+    }
+  },
+  "baseline_validation": {
+    "model": "majority baseline",
+    "accuracy": 0.966,
+    "precision_1": 0.0,
+    "recall_1": 0.0,
+    "f1_1": 0.0
+  },
+  "environment": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1"
+  }
+}

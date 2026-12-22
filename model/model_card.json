@@ -1,0 +1,60 @@
+{
+  "model_version": "v1-A-it7207-a-20261222-130808",
+  "training_job": "it7207-a-20261222-130808",
+  "model_artifact_s3_key": "it7207-capstone/output/it7207-a-20261222-130808/output/model.tar.gz",
+  "container_image": "sagemaker-xgboost:1.7-1",
+  "hyperparameters": {
+    "objective": "binary:logistic",
+    "num_round": "150",
+    "max_depth": "4",
+    "eta": "0.1",
+    "subsample": "0.8",
+    "eval_metric": "logloss",
+    "seed": "42"
+  },
+  "threshold": 0.5,
+  "feature_order": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "units": {
+    "Type": "L/M/H",
+    "Air temperature [K]": "Kelvin",
+    "Process temperature [K]": "Kelvin",
+    "Rotational speed [rpm]": "rpm",
+    "Torque [Nm]": "Nm",
+    "Tool wear [min]": "minutes"
+  },
+  "type_map": {
+    "L": 0,
+    "M": 1,
+    "H": 2
+  },
+  "dataset_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "training_runtime_seconds": {
+    "it7207-a-20261222-130808": 130,
+    "it7207-b-20261222-130808": 129
+  },
+  "billable_seconds": {
+    "it7207-a-20261222-130808": 130,
+    "it7207-b-20261222-130808": 129
+  },
+  "model_size_kb": {
+    "A": 58.5,
+    "B": 63.4
+  },
+  "environment": {
+    "python": "3.10.20",
+    "boto3": "1.45.5",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "region": "us-east-1",
+    "instance_type": "ml.m5.large",
+    "xgboost_container": "1.7-1",
+    "sagemaker_sdk": "2.189.0"
+  }
+}

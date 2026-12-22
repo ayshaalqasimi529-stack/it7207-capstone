@@ -1,0 +1,11 @@
+case,true_class,expected,what happened,model_version
+valid record_id 35,1,prediction returned,"class 1 (Failure), score 0.99122",v1-A-it7207-a-20261222-130808
+valid record_id 49,1,prediction returned,"class 1 (Failure), score 0.613217",v1-A-it7207-a-20261222-130808
+valid record_id 104,1,prediction returned,"class 1 (Failure), score 0.929643",v1-A-it7207-a-20261222-130808
+valid record_id 0,0,prediction returned,"class 0 (No failure), score 0.000245",v1-A-it7207-a-20261222-130808
+valid record_id 1,0,prediction returned,"class 0 (No failure), score 0.000324",v1-A-it7207-a-20261222-130808
+valid record_id 2,0,prediction returned,"class 0 (No failure), score 0.000834",v1-A-it7207-a-20261222-130808
+missing field (torque removed),-,rejected by client,rejected: Missing field: torque_nm [client (before sending to AWS)],-
+unsupported Type 'X',-,rejected by client,"rejected: Unsupported Type 'X' (allowed: L, M, H) [client (before sending to AWS)]",-
+non-numeric tool wear 'abc',-,rejected by client,"rejected: tool_wear_min must be a number, got 'abc' [client (before sending to AWS)]",-
+non-finite speed (infinity),-,rejected by client,"rejected: rotational_speed_rpm must be a finite number, got inf [client (before sending to AWS)]",-
